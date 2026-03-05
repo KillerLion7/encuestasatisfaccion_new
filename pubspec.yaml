@@ -1,0 +1,48 @@
+name: encuestasatisfaccion_new
+description: "App de encuesta que guarda resultados en un Excel persistente"
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  # Excel
+  excel: ^4.0.6
+
+  # Selección de carpeta (una sola vez)
+  file_picker: ^8.0.0
+
+  # Persistir la ruta elegida
+  shared_preferences: ^2.2.2
+
+  # Fechas
+  intl: ^0.19.0
+
+  # Iconos iOS
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_native_splash: ^2.4.0
+
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
+
+flutter_native_splash:
+  color: "#F4F6F5"
+  image: assets/logo.png
+  android: true
+  ios: true
